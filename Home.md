@@ -48,3 +48,5 @@ For the feature set email, voice, admin ; cheapest plan is PLAN1,PLAN3 and the p
 
 Winner is PLAN1 + PLAN3 with price 225
 
+# Components
+![Components](https://github.com/debmalya/odysses/blob/master/doc/BestPlan.jpg)

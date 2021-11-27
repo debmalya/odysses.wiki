@@ -17,7 +17,7 @@ Next we will be asked with a combination of features and the cheapest combinatio
 For the feature set email, voice, admin ; cheapest plan is PLAN1,PLAN3 and the price is  225.
 
 # Solution
-## Current approach
+## Missing Feature Analysis
 * Check the missing features.
 
 | Plan         | Price     | Features               |Missing Features |              
